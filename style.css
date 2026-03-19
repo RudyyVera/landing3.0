@@ -1,0 +1,382 @@
+/* --- Carrusel y Spotify Top Tracks --- */
+/* --- Top Tracks libres --- */
+/* Animaciones scroll fade-in y slide-up */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(.77,0,.175,1), transform 0.8s cubic-bezier(.77,0,.175,1);
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.top-tracks-free {
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 40px;
+}
+.carousel-free {
+        /* Animación scroll */
+        will-change: opacity, transform;
+    }
+    width: 540px;
+    height: 540px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.carousel-slides-free {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.carousel-slide-free {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.7s cubic-bezier(.77,0,.175,1), transform 0.7s cubic-bezier(.77,0,.175,1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+.carousel-slide-free img {
+    width: 540px;
+    height: 540px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.8);
+    filter: brightness(0.85) contrast(1.1);
+}
+.carousel-info-free {
+    margin-top: 16px;
+    text-align: center;
+}
+.carousel-info-free h3 {
+    color: #fff;
+    font-size: 1.2em;
+    margin-bottom: 4px;
+}
+.carousel-info-free span {
+    color: #bdbdbd;
+    font-size: 1em;
+}
+.carousel-controls-free {
+    margin-top: 12px;
+    display: flex;
+        margin-top: 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100px;
+        position: relative;
+        top: 0;
+    justify-content: center;
+}
+.carousel-controls-free button {
+    background: #232323;
+    color: #ffd700;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    font-size: 1.5em;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    transition: background 0.3s, color 0.3s;
+}
+.carousel-controls-free button:hover {
+    background: #ffd700;
+    color: #232323;
+}
+.spotify-free {
+        /* Animación scroll */
+        will-change: opacity, transform;
+    }
+    width: 420px;
+    height: 420px;
+        width: 420px;
+        height: 420px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.7);
+    border-radius: 12px;
+    overflow: hidden;
+}
+.spotify-free iframe {
+    border-radius: 18px;
+    width: 100%;
+    height: 100%;
+}
+@media (max-width: 900px) {
+    .top-tracks-free {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .carousel-free, .spotify-free {
+        width: 98vw;
+        height: 320px;
+        margin-bottom: 24px;
+    }
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700;900&display=swap');
+
+/* ====== TABLA ESTILO TELETICKET ====== */
+.tlx-table-espaciosa {
+    margin: 0 auto 0 auto;
+    width: 80%;
+    text-align: center;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: none;
+    border: 2px solid #bfcbe6;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+.tlx-table-espaciosa th, .tlx-table-espaciosa td {
+    text-align: center !important;
+    padding: 10px 18px !important;
+    font-family: 'Montserrat Alternates', Arial, sans-serif !important;
+    font-size: 18px !important;
+    font-weight: 900;
+    color: #fff;
+    border-bottom: 1.5px solid #bfcbe6;
+    background: none;
+    vertical-align: middle !important;
+}
+.tlx-table-espaciosa th {
+    font-size: 15px !important;
+    text-transform: uppercase;
+    color: #ffe066;
+    background: none;
+    border-bottom: 2.5px solid #ffe066;
+    letter-spacing: 1px;
+}
+.tlx-table-espaciosa tr:last-child td {
+    border-bottom: none;
+}
+.tlx-table-espaciosa td {
+    font-weight: 700;
+}
+.dot.platinum { background: #a084e8 !important; }
+.dot.vip { background: #ffe066 !important; }
+.dot.general { background: #5ee6b0 !important; }
+.btn-buy-compact {
+    padding: 8px 22px !important;
+    font-size: 15px !important;
+    border-radius: 4px !important;
+    width: auto !important;
+    min-width: 100px;
+    font-family: 'Montserrat Alternates', Arial, sans-serif !important;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+/* Espaciado extra entre mapa y tabla y filas de la tabla */
+.map-box {
+    margin-bottom: 48px !important;
+}
+.tlx-table-compact th, .tlx-table-compact td {
+    padding: 22px 16px !important;
+    font-size: 16px !important;
+}
+/* ====== ESTILOS INTERMEDIOS PARA MAPA Y PRECIOS ====== */
+.tlx-card-compact {
+    padding: 28px 20px !important;
+    max-width: 520px;
+    margin: 0 auto;
+}
+.tlx-table-compact th, .tlx-table-compact td {
+    padding: 13px 12px !important;
+    font-size: 15px !important;
+}
+.tlx-table-compact th {
+    font-size: 12px !important;
+}
+.btn-buy-compact {
+    padding: 10px 20px !important;
+    font-size: 15px !important;
+    border-radius: 4px !important;
+    width: auto !important;
+    min-width: 100px;
+}
+.map-box img {
+    max-width: 420px !important;
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+.map-box p {
+    font-size: 13px !important;
+    margin-top: 7px !important;
+}
+:root {
+    --gold: #fcc000;
+    --red: #e60012;
+    --dark: #0a0a0a;
+    --nav-h: 80px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--dark);
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+#particles-canvas { position: fixed; top: 0; left: 0; z-index: -1; pointer-events: none; }
+
+.navbar {
+    position: fixed; top: 0; width: 100%; height: var(--nav-h);
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    z-index: 2000;
+    display: flex; align-items: center;
+}
+
+.nav-container {
+    width: 95%; max-width: 1400px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+}
+
+.brand-logo { height: 50px; width: auto; }
+
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a {
+    color: #fff; text-decoration: none; font-size: 13px; font-weight: 700;
+    text-transform: uppercase; transition: 0.3s;
+}
+.nav-links a.active, .nav-links a:hover { color: var(--gold); }
+
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.parallax-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 140vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 60%;
+    z-index: 1;
+    transition: background-position 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-fade-bottom {
+    position: absolute; bottom: 0; left: 0; width: 100%; height: 25%;
+    background: linear-gradient(to top, var(--dark), transparent);
+    z-index: 2;
+}
+
+.content-section { padding: 100px 5%; position: relative; z-index: 3; }
+.title-glow { font-size: 3rem; color: var(--gold); text-shadow: 0 0 15px rgba(230, 0, 18, 0.5); margin-bottom: 30px; }
+.tlx-card { background: none; padding: 0; border-radius: 0; border: none; box-shadow: none; }
+
+/* Estructura actualizada para match con Imagen 2 */
+.tlx-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1.8fr; 
+    gap: 40px; 
+    align-items: center;
+}
+
+.map-box img {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    display: block;
+}
+
+.map-box p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #888;
+}
+
+.tlx-table { width: 100%; border-collapse: collapse; }
+.tlx-table th { 
+    color: #888; 
+    text-align: left; 
+    padding: 15px; 
+    border-bottom: 1px solid #333; 
+    font-size: 11px; 
+    text-transform: uppercase;
+}
+
+.tlx-table td { 
+    padding: 25px 15px; 
+    border-bottom: 1px solid #222; 
+    font-weight: 700; 
+    font-size: 14px;
+}
+
+.dot { height: 18px; width: 18px; border-radius: 50%; display: inline-block; margin-right: 12px; vertical-align: middle; transition: transform 0.2s; }
+.platinum { background: #9c27b0; } 
+.vip { background: #2196f3; } 
+.general { background: #4caf50; }
+
+.btn-buy { 
+    background: var(--red); 
+    color: #fff; 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 4px; 
+    font-weight: 900; 
+    cursor: pointer; 
+    transition: 0.3s; 
+    width: 100%;
+}
+
+.btn-buy:hover { background: #b3000e; transform: scale(1.05); }
+
+.spotify-floating-player {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px; 
+    z-index: 4000; 
+    filter: drop-shadow(0 0 15px rgba(0, 0, 0, 0.7));
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+}
+
+@media (max-width: 900px) {
+    .tlx-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .spotify-floating-player {
+        width: 250px;
+        bottom: 10px;
+        right: 10px;
+    }
+}
